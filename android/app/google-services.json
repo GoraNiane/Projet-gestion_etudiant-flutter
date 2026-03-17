@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "612184011107",
+    "project_id": "gestion-etudiants-2d9c2",
+    "storage_bucket": "gestion-etudiants-2d9c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612184011107:android:4bf4c6bf2d696e2437a356",
+        "android_client_info": {
+          "package_name": "com.example.gestion_etudiants"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAinPHna4DiPdTdprNdUtLl94-wRioBzlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
